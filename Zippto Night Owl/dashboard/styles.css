@@ -1,0 +1,7 @@
+<style>
+.stApp{background:linear-gradient(135deg,#07111f 0%,#10172b 55%,#17112d 100%);color:#eef2ff}
+[data-testid="stMetric"]{background:linear-gradient(145deg,#141e35,#1c2140);border:1px solid #353366;padding:18px 20px;border-radius:16px;box-shadow:0 10px 28px #05081666}
+[data-testid="stMetricLabel"]{color:#aab7d4}
+h1,h2,h3{letter-spacing:-.03em}
+.block-container{padding-top:1.6rem;max-width:1500px}
+</style>
